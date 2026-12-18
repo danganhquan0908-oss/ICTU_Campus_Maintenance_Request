@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ictuOpsBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#ictuOpsBg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#3B82F6" stroke-opacity="0.38" stroke-width="1.5"/>
+  <path d="M16 45V23L32 14L48 23V45" stroke="#F8FAFC" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 45V33H39V45" stroke="#93C5FD" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="12" y1="45" x2="52" y2="45" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="48" cy="17" r="7.5" fill="#10B981" stroke="#0F172A" stroke-width="2.6"/>
+  <path d="M44.8 17.1L47 19.3L51.3 14.9" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "ICTU Campus Maintenance Requests",
+  "short_name": "CampusFix",
+  "description": "Fault reporting and repair follow-up for ICTU classrooms and campus facilities",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#005bbb",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

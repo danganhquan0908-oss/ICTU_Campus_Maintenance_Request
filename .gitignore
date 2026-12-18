@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+.aspnet-keys/
+.nuget-packages/
+App_Data/
+TestResults/
+*.log
+*.binlog
